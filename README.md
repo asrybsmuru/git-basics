@@ -1,2 +1,2 @@
-Learn git from ziro to hero
+Learn Git from zero to hero
 
